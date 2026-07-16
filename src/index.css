@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  color: black;
+
+  font-family: Inter;
+}
+
+body {
+  padding-left: 32.5%;
+  padding-right: 32.5%;
+  padding-top: 5.5%;
+  padding-bottom: 5.5%;
+
+  background-color: #0B2434;
+
+  overflow : hidden; /* For when the confetti falls, a scroll bar appears which distors the page, to avoid it */
+}
+
+.main{
+  height: 90%;
+  background-color: #F5F5F5;
+  border-radius: 5%;
+}
+
+.heading{
+  font-weight: 550;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  padding-top: 10px;
+}
+
+.description{
+  font-weight: 550;
+  font-size: 18px;
+  color: rgb(125, 121, 121);
+  padding-left: 35px;
+  padding-right: 35px;
+  text-align: center;
+}
+
+.stats{
+  display: grid;
+  grid-template-columns: 60px 30px; 
+  column-gap: 130px;
+  row-gap: 30px;
+  grid-template-rows: 10px;
+  padding-left: 27%;
+  margin-top: 20px;
+  margin-bottom: -5px;
+}
+
+.statsHeading{
+  font-weight: 600;
+}
+
+.stats{
+  font-weight: 500;
+}
+
+.diceWrapper{
+  width: 80%;
+  height: 30%;
+
+  display: grid;
+  grid-template-columns: 30px 30px 30px 30px 30px; 
+  column-gap: 40px;
+  row-gap: 40px;
+  grid-template-rows: 20px;
+  padding-left: 18%;
+  padding-right: 17.5%;
+  margin-top: 20px;
+  margin-bottom: -5px;
+}
+
+.diceUnHeld{
+  width: 40px;
+  height: 40px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 550;
+  font-size: 20px ;
+
+  box-shadow: 0px 6px 4px -4px rgba(110, 108, 108, 0.3);
+}
+
+.diceHeld{
+  width: 40px;
+  height: 40px;
+  background-color: #eebd1e;
+  border-radius: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 550;
+  font-size: 20px ;
+
+  box-shadow: 0px 6px 4px -4px rgba(110, 108, 108, 0.3);
+}
+
+.rollDiceButton{
+  border-radius: 5%;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 550;
+  margin-left: 40%;
+  width: 100px;
+  height: 40px;
+  background-color: #5035FF;
+}
+
+.newGameButton{
+  border-radius: 5%;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 550;
+  margin-left: 40%;
+  width: 100px;
+  height: 40px;
+  background-color: #5035FF;
+}
+
+.diceHeld:hover, .diceUnHeld:hover, .rollDiceButton:hover, .newGameButton:hover{
+  scale: 1.05;
+}
+
+.noDisplay{
+  display: hidden;
+  opacity: 0;
+}
+
